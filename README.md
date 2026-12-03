@@ -182,5 +182,3 @@ Library yang dipakai (sudah tersedia di Colab): `pandas`, `numpy`, `scipy`, `sci
 8. NFPA 70E (2024). *Standard for Electrical Safety in the Workplace*. National Fire Protection Association.
 9. OSHA 29 CFR 1910.147. *The Control of Hazardous Energy (Lockout/Tagout)*. U.S. Department of Labor.
 
-## 9. Catatan
-Kode dan README ini dibuat dengan bantuan AI, lalu dibaca, dijalankan, dan dipahami oleh penulis.
