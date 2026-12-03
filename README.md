@@ -34,7 +34,7 @@ Semua kode ada di notebook [`Erik Setiawan-Uas ADKP Electrical Safety Monte Carl
 ## 3. Metode
 
 ### a. Pembersihan data
-Kolom berikut **dibuang** dari fitur supaya model jujur dan tidak "nyontek":
+Kolom berikut **dibuang** dari fitur supaya model lebih transparan dalam penyajian data:
 
 | Jenis kolom | Contoh | Alasan |
 |---|---|---|
